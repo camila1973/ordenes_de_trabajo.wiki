@@ -15,9 +15,6 @@ El sistema permite llevar un control detallado de:
 
 * Validaciones técnicas realizadas en cada servicio
 
-El sistema está diseñado para garantizar trazabilidad, control de stock, eficiencia operativa y organización jerárquica del acceso a funcionalidades, según el rol del usuario autenticado.
+# Documentación
 
-
-* Historial de movimientos de insumos para trazabilidad
-
-* Parámetros del sistema, como tipos de servicio, categorías de insumos ,estados de equipos, entre otros.
+ * ### [Arquitectura del sistema](https://github.com/camila1973/ordenes_de_trabajo/wiki/Arquitectura-del-Sistema)
