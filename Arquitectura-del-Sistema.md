@@ -1,0 +1,13 @@
+* Modelo: Cliente/Servidor
+
+* Frontend: Angular
+
+* Backend: FastAPI
+
+* Base de datos: PostgreSQL / MySQL
+
+* Seguridad: JWT + control de roles
+
+* Modelo de datos: [Modelo de datos inicial](https://lucid.app/lucidchart/e5380d4f-4420-4944-8c22-8ad072210a38/edit?viewport_loc=-1863%2C86%2C4391%2C2032%2C0_0&invitationId=inv_5a98ddf6-f51d-420c-a47b-68657abb3cf0)
+
+* Arquitectura Nube incial:
