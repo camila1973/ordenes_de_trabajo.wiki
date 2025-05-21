@@ -40,55 +40,55 @@
 ***
 
 🏬 Oficinas técnicas
-   ├─ Registrar oficina
-   └─ Consultar oficinas
+*    Registrar oficina
+*    Consultar oficinas
 
 ***
 
 📦 Inventarios
-   ├─ Ingreso insumos
-   ├─ Salida insumos
-   ├─ Transferencia entre oficinas
-   ├─ Consulta inventario
-   ├─ Alertas de stock
-   └─ Historial movimientos
+*    Ingreso insumos
+*    Salida insumos
+*    Transferencia entre oficinas
+*    Consulta inventario
+*    Alertas de stock
+*    Historial movimientos
 
 ***
 
 🛠 Insumos
-   ├─ Registrar insumo
-   ├─ Consultar insumos
-   └─ Categorías de insumo
+*    Registrar insumo
+*    Consultar insumos
+*    Categorías de insumo
 
 ***
 
 🌆 Ciudades
-   ├─ Registrar ciudad
-   └─ Consultar ciudades
+*    Registrar ciudad
+*    Consultar ciudades
 
 
 ***
 
 🛰️ Equipos
-   ├─ Registrar equipo
-   ├─ Consultar equipos
-   ├─ Registrar GPS
-   ├─ Registrar SIM
-   └─ Consultar historial de asignación (opcional)
+*    Registrar equipo
+*    Consultar equipos
+*    Registrar GPS
+*    Registrar SIM
+*    Consultar historial de asignación (opcional)
 
 ***
 
 ⚙️ Parámetros del sistema
-   ├─ Roles de usuario
-   ├─ Tipos de servicio
-   ├─ Estados de equipo
-   └─ Configuración general
+*    Roles de usuario
+*    Tipos de servicio
+*    Estados de equipo
+*    Configuración general
 
 ***
 
 📈 Reportes
-   ├─ Servicios por técnico
-   ├─ Consumo de insumos
-   ├─ Costos por oficina
-   └─ Tiempos promedio
+*    Servicios por técnico
+*    Consumo de insumos
+*    Costos por oficina
+*    Tiempos promedio
 
