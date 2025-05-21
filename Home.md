@@ -17,4 +17,5 @@ El sistema permite llevar un control detallado de:
 
 # Documentación
 
+ * ### [Objetivos del sistema](https://github.com/camila1973/ordenes_de_trabajo/wiki/Objetivos-del-sistema)
  * ### [Arquitectura del sistema](https://github.com/camila1973/ordenes_de_trabajo/wiki/Arquitectura-del-Sistema)
