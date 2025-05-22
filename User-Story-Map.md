@@ -161,16 +161,15 @@
 
 ***
 🧬 Inventario de laboratorio
-Registrar entrada de componente
+* Registrar entrada de componente
 
-Registrar consumo de componente en reparación
+* Registrar consumo de componente en reparación
 
-Editar cantidad o stock mínimo
+* Editar cantidad o stock mínimo
 
-Consultar inventario de laboratorio
+* Consultar inventario de laboratorio
 
-Alertas por stock mínimo
+* Alertas por stock mínimo
 
-Historial de uso por componente
 
 
