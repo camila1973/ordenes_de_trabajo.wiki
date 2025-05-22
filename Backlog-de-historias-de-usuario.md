@@ -7,8 +7,8 @@
 | HU05 | Login |Como usuario quiero ingresar al sistema con su debida autenticación| 5|
 | HU06 |Crear Ciudad |Como administrador quiero crear ciudades para categorizar empresas| 5|
 | HU07 |Editar Ciudad|Como administrador quiero modificar los datos de una ciudad  existente| 5|
-| HU06 |Crear Empresa |Como administrador quiero crear empresas para categorizar servicios tecnicos| 5|
-| HU07 |Editar Empresa|Como administrador quiero modificar los datos de una empresa  existente| 5|
-| HU07 |Crear Propietario|Como administrador quiero registrar propietarios de vehículos| 5|
-| HU07 |Editar Propietario|Como administrador quiero modificar los datos de un propietario existente existente| 5|
+| HU08 |Crear Empresa |Como administrador quiero crear empresas para categorizar servicios tecnicos| 5|
+| HU09 |Editar Empresa|Como administrador quiero modificar los datos de una empresa  existente| 5|
+| HU010 |Crear Propietario|Como administrador quiero registrar propietarios de vehículos| 5|
+| HU011 |Editar Propietario|Como administrador quiero modificar los datos de un propietario existente existente| 5|
 
