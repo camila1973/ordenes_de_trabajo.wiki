@@ -23,6 +23,5 @@
 
 
 # Arquitectura incial Backend
-![INFRA BACKEND (2)](https://github.com/user-attachments/assets/e9c313e9-0f69-4254-8960-d6a6470fa4cd)
 
-
+![INFRA BACKEND](https://github.com/user-attachments/assets/65e282b1-9e75-42a3-9165-4ea103015085)
