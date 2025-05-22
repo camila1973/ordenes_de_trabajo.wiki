@@ -2,8 +2,8 @@
 |------|------------------------------------------------|-------------------------|--------------------------------|
 | HU01 |Crear usuario |Como administrador quiero registrar usuarios para dar acceso al sistema | 5|
 | HU02 |Crear Roles |Como administrador quiero crear los roles que tendra el sistema | 5|
-| HU03 |Consultar usuarios|Como administrador quiero ver el listado de usuarios para gestionar su acceso | 5|
-| HU04 |Consultar roles|Como administrador quiero ver el listado de roles para gestionar el acceso de usuarios  | 5|
+| HU03 |Consultar usuarios|Como administrador quiero ver el listado de usuarios para gestionar su acceso | 3|
+| HU04 |Consultar roles|Como administrador quiero ver el listado de roles para gestionar el acceso de usuarios  | 3|
 | HU05 | Login |Como usuario quiero ingresar al sistema con su debida autenticación| 5|
 | HU06 |Crear Ciudad |Como administrador quiero crear ciudades para categorizar empresas| 5|
 | HU07 |Editar Ciudad|Como administrador quiero modificar los datos de una ciudad  existente| 5|
